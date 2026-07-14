@@ -10,7 +10,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                echo "Triggered by push to: ${BRANCH}"
+                echo "Triggered by push to : ${BRANCH}"
                 echo "Commit: ${COMMIT}"
                 echo "Running on agent: ${env.NODE_NAME}"
                 checkout scm
